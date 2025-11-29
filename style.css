@@ -1,0 +1,190 @@
+*{
+	padding: 0;
+	margin: 0;
+	box-sizing : border-box;
+}
+
+body{
+	font-family: "PT Sans", sans-serif;
+}
+
+
+.hereSection{
+	background-color: #fcdb00;
+	padding: 60px 0 105px;
+}
+
+.hereSection .header{
+	margin-bottom: 60px;
+}
+
+
+.hereSection .navbar ul li{
+	display: inline-block;
+}
+
+.navbar ul li{
+	margin-left: 50px;
+}
+
+.navbar ul li a{
+	text-transform: capitalize;
+	color: #010101;
+	font-size: 22px;
+	font-weight: bold;
+	padding: 10px;
+}
+
+.navbar ul li .active{
+	font-weight: 300;
+}
+
+.hereSection .inspiration{
+	margin-top: 75px;
+}
+
+.hereSection .inspiration .para{
+	font-size: 16px;
+	color: #555;
+	font-weight: 400;
+	margin-bottom: 35px;
+}
+
+
+.hereSection .s-icons li{
+	display: inline-block;
+	margin-right: 35px;
+}
+
+
+.hereSection .s-icons li a{
+	color: #010101;
+	font-size: 42px;
+}
+
+.hereSection .s-icons li a i{
+	transition: all 0.7s linear;
+}
+
+.hereSection .s-icons li a i:hover{
+	transform: scale(1.2) rotate(360deg);
+}
+
+.hereSection .hero-img{
+	margin-left: 24%; 
+}
+
+
+/*................................hereSection end............................... */
+
+
+.featureSection{
+	padding: 120px 0 75px;
+}
+
+.featureSection .t-features{
+	margin-bottom: 65px;
+}
+
+.featureSection .thumnail{
+	margin-bottom: 90px;
+}
+
+.featureSection .thumnail i{
+	font-size: 50px;
+	/* font-weight: 400; */
+	/* color: #010101; */
+}
+
+.featureSection .thumnail .thumnail-info h4{
+	font-size: 22px;
+	font-weight: 400;
+	color: #010101;
+	text-transform: capitalize;
+	margin-bottom: 15px;
+}
+
+.featureSection .thumnail .thumnail-info p{
+	font-size: 16px;
+	color:#898989;
+	font-weight: 400;
+}
+
+/*................................featureSection end............................... */
+
+
+
+
+.contact-section{
+	padding: 95px 0 135px;
+	background-color: #010101;
+}
+
+
+.contact-section .contact-info h2{
+	color: #fcdb00;
+	font-weight: 400;
+}
+
+
+.contact-section .contact-info h3{
+	color: #898989;
+	font-family: "Open Sans", sans-serif;
+}
+
+
+.contact-section .contact-email{
+	padding-left: 25px;
+	height: 50px;
+	width: calc(100% - 160px);
+	outline: none;
+	border-radius: 5px;
+}
+
+.contact-section .form-group{
+	margin-bottom: 80px;
+}
+
+.contact-section .submit-btn{
+	height: 50px;
+	width: 125px;
+	background-color: #fcdb00;
+	border-radius: 5px;
+	font-size: 16px;
+	font-weight: bold;
+	color: #010101;
+	cursor: pointer;
+	text-transform: uppercase;
+}
+
+
+.contact-section .contact-email::placeholder{
+	font-size: 16px;
+	color: #898989;
+}
+
+.contact-section .footer-icons{
+	margin-bottom: 130px;
+}
+
+.contact-section .footer-icons li{
+	display: inline-block;
+	margin-left: 30px;
+}
+
+
+.contact-section .footer-icons a i{
+	color: #fcdb00;
+	font-size: 42px;
+}
+
+.contact-section .footer-list a{
+	color: #fff;
+	text-transform: capitalize;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.contact-section address li{
+	font-style: normal;
+}
